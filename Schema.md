@@ -27,5 +27,14 @@ Comments
 |        body       | string    | null: false            |
 | parent_comment_id | integer   | add_index              |
 
+Playlist
+
+| Column Name: | Datatype: | Details                |
+|:------------:|-----------|------------------------|
+|  creater_id  | integer   | null: false, add_index |
+|     title    | string    | null: false, add_index |
+|     genre    | string    |                        |
+|   track_id   | integer   | null: false, add_index |
+
 
 Tracks Having Comments * *
