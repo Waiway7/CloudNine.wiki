@@ -31,7 +31,7 @@ Playlist
 
 | Column Name: | Datatype: | Details                |
 |:------------:|-----------|------------------------|
-|  creater_id  | integer   | null: false, add_index |
+|  uploader_id | integer   | null: false, add_index |
 |     title    | string    | null: false, add_index |
 |     genre    | string    |                        |
 |   track_id   | integer   | null: false, add_index |
