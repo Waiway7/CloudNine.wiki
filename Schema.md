@@ -37,4 +37,16 @@ Playlist
 |   track_id   | integer   | null: false, add_index |
 
 
-Tracks Having Comments * *
+User likes to Track
+
+| Column Name: | Datatype: | Details                |
+|:------------:|-----------|------------------------|
+|    user_id   | integer   | null: false, add_index |
+|   track_id   | integer   | null: false, add_index |
+
+User Follows Playlist
+
+| Column Name: | Datatype: | Details                |
+|:------------:|-----------|------------------------|
+|    user_id   | integer   | null: false, add_index |
+|  playlist_id | integer   | null: false, add_index |
