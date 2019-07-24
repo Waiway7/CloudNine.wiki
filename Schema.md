@@ -1,20 +1,28 @@
 Users
-
-* username - null: false, add_index, unique
-* session_token - null: false, add_index, unique
-* password_digest - null: false
+|   Column Name:  | Datatype: | Details                        |
+|:---------------:|-----------|--------------------------------|
+|     username    | string    | null: false, add_index, unique |
+|  session_token  | string    | null: false, add_index, unique |
+| password_digest | string    | null: false                    |
 
 Tracks
-* user_id - null: false, add_index
-* Title - null: false, add_index
-* Description
-* Picture
-* //Genre
-* //Description
+| Column Name: | Datatype: | Details                |
+|:------------:|-----------|------------------------|
+|  uploader_id | integer   | null: false, add_index |
+|     title    | string    | null: false, add_index |
+|  description | string    |                        |
+|   image_id   | integer   | add_index              |
+|   track_id   | integer   | null: false, add_index |
+|  comment_id  | integer   | add_index              |
+|  description | string    |                        |
+|     genre    | string    |                        |
 
 Comments
-* author_id - null: false, add_index
-* body - null: false
-Comment-to-Comment * *
+|    Column Name:   | Datatype: | Details                |
+|:-----------------:|-----------|------------------------|
+|     author_id     | integer   | null: false, add_index |
+|        body       | string    | null: false            |
+| parent_comment_id | integer   | add_index              |
+
 
 Tracks Having Comments * *
