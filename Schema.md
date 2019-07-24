@@ -1,4 +1,5 @@
 Users
+
 |   Column Name:  | Datatype: | Details                        |
 |:---------------:|-----------|--------------------------------|
 |     username    | string    | null: false, add_index, unique |
@@ -6,6 +7,7 @@ Users
 | password_digest | string    | null: false                    |
 
 Tracks
+
 | Column Name: | Datatype: | Details                |
 |:------------:|-----------|------------------------|
 |  uploader_id | integer   | null: false, add_index |
@@ -18,6 +20,7 @@ Tracks
 |     genre    | string    |                        |
 
 Comments
+
 |    Column Name:   | Datatype: | Details                |
 |:-----------------:|-----------|------------------------|
 |     author_id     | integer   | null: false, add_index |
