@@ -6,17 +6,19 @@
         id: 1,
         name: "fireapp",
         email: "fire-email@gmail.com",
-        img_url: "unknown.com"
-        tracks_id: [2, 5, 7]
-        comment_id: [1, 2, 6]
+        img_url: "unknown.com",
+        tracks_id: [2, 5, 7],
+        playlists_id: [1, 3, 5]
+        comment_id: [1, 2, 6],
         following_id: [1, 7, 9]
       }
       
       2: {
         id: 2,
-        name: "eurphoriapp",
+        name: "eurphoricapp",
         email: "be-basic@gmail.com",
         img_url: ""
+        playlists_id: []
         tracks_id: []
         comment_id: []
         following_id: [2, 5, 7]
