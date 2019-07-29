@@ -3,6 +3,7 @@ Users
 |   Column Name:  | Datatype: | Details                        |
 |:---------------:|-----------|--------------------------------|
 |     username    | string    | null: false, add_index, unique |
+|      email      | string    | null: false, add_index, unique |
 |  session_token  | string    | null: false, add_index, unique |
 | password_digest | string    | null: false                    |
 
