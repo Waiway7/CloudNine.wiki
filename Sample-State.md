@@ -25,13 +25,39 @@
       }  
     }
   tracks: {
-    1 {
+    1: {
       id: 1
-      uploader_id: 
-      song_url: "aws.server/music/404"
+      uploader_id: 1,
+      song_url: "aws.server/music/404",
+      image_url: "aws.server/appacademy_logo/422
+    } 
+    1: {
+      id: 1
+      uploader_id: 1,
+      song_url: "aws.server/music/404",
       image_url: "aws.server/appacademy_logo/422
     }
-    
+    2: {
+      id: 2
+      uploader_id: 1,
+      song_url: "aws.server/music/500",
+      image_url: "aws.server/appacademy_logo/dogs"
+    }
   }
+  playlist: {
+    1: {
+      id: 1,
+      tracks_id: [1, 2, 3, 4]
+    }
+  }
+  comments: {
+   1: {
+     id: 1
+     body: "fire music brah!"
+   }
+   2: {
+     id: 2
+     body: "true that music pretty lit"
+   }
   }
 }
