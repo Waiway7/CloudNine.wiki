@@ -20,7 +20,7 @@ Tracks
 |  comment_id  | integer   | add_index              |
 |  description | string    |                        |
 |     genre    | string    |                        |
-|   track_id   | integer   | null: false, add_index |
+|  playlist_id | integer   | null: false, add_index |
 
 Comments
 
